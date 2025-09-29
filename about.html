@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About SGAFC Accounting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .testimonial-card {
+            background-color: #f9fafb;
+            border-left: 4px solid #3b82f6;
+        }
+        /* Slideshow styles */
+        .scroller {
+            max-width: 600px;
+            overflow: hidden;
+            -webkit-mask: linear-gradient(90deg, transparent, white 20%, white 80%, transparent);
+            mask: linear-gradient(90deg, transparent, white 20%, white 80%, transparent);
+        }
+        .scroller__inner {
+            display: flex;
+            gap: 1rem;
+            padding-block: 1rem;
+            animation: scroll 30s linear infinite;
+        }
+        @keyframes scroll {
+            to {
+                transform: translate(calc(-50% - 0.5rem));
+            }
+        }
+        .scroller[data-animated="true"] .scroller__inner {
+            width: max-content;
+            flex-wrap: nowrap;
+        }
+        .scroller__inner img {
+            height: 100px;
+            max-width: none;
+            object-fit: contain;
+        }
+
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header id="header" class="bg-white sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="./index.html" class="flex items-center">
+                <img src="https://i.imgur.com/ytL7NUX.png" alt="SGAFC Logo" class="h-12 w-auto">
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="./index.html" class="text-gray-600 hover:text-blue-600 transition-colors">Home</a>
+                <a href="./about.html" class="text-blue-600 font-semibold">About Us</a>
+                <a href="./services.html" class="text-gray-600 hover:text-blue-600 transition-colors">Services</a>
+                <a href="./tax-savings.html" class="text-gray-600 hover:text-blue-600 transition-colors">Tax Savings</a>
+                <a href="./contact.html" class="text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+            </div>
+            <a href="#" class="open-modal-button hidden md:block bg-blue-600 text-white py-2 px-6 rounded-lg hover:bg-blue-700 transition-all shadow-sm">Get a Quote</a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="./index.html" class="block py-2 text-gray-600 hover:text-blue-600">Home</a>
+            <a href="./about.html" class="block py-2 text-blue-600 font-semibold">About Us</a>
+            <a href="./services.html" class="block py-2 text-gray-600 hover:text-blue-600">Services</a>
+            <a href="./tax-savings.html" class="block py-2 text-gray-600 hover:text-blue-600">Tax Savings</a>
+            <a href="./contact.html" class="block py-2 text-gray-600 hover:text-blue-600">Contact</a>
+            <a href="#" class="open-modal-button block mt-2 bg-blue-600 text-white text-center py-2 px-6 rounded-lg hover:bg-blue-700 transition-all">Get a Quote</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="bg-blue-600 text-white py-20 md:py-28">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold">About SGAFC Group</h1>
+                <p class="mt-4 text-lg text-blue-100 max-w-3xl mx-auto">Your trusted partner in accounting, audit, and tax services, dedicated to making your work easier.</p>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <img src="https://i.imgur.com/WmMHcky.jpeg" alt="SGAFC team" class="rounded-xl shadow-lg w-full h-full object-cover">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-4">A Legacy of Expertise</h2>
+                        <p class="text-gray-600 mb-4 leading-relaxed">For over 25 years, SGAFC GROUP (PTY) LTD has been a cornerstone of the financial industry in South Africa. Our journey began with a simple mission: to provide unparalleled professional advice and help to businesses and individuals navigating the complexities of finance and tax law.</p>
+                        <p class="text-gray-600 mb-6 leading-relaxed">In 2022, our commitment to excellence was recognized when we were named the industry leader, a testament to our unique blend of expertise, passion, and client-first approach. We are more than just accountants; we are partners in your success.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Why Choose SGAFC?</h2>
+                    <p class="mt-3 text-gray-600 max-w-2xl mx-auto">Our unique strengths set us apart and ensure your peace of mind.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="text-center p-8">
+                        <div class="bg-blue-600 text-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 shadow-lg">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 S0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Experienced Advisors</h3>
+                        <p class="text-gray-600">Our team brings decades of collective experience in IFRS, tax law, and financial advisory to serve you.</p>
+                    </div>
+                    <div class="text-center p-8">
+                        <div class="bg-blue-600 text-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 shadow-lg">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">One Step Ahead</h3>
+                        <p class="text-gray-600">We stay ahead of regulatory changes and industry trends, ensuring your business is always prepared and compliant.</p>
+                    </div>
+                    <div class="text-center p-8">
+                        <div class="bg-blue-600 text-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 shadow-lg">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Knowledge For Your Needs</h3>
+                        <p class="text-gray-600">We tailor our extensive knowledge to fit your unique situation, providing practical solutions that drive results.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="bg-gray-50 rounded-xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-12">
+                     <div class="md:w-1/3 text-center md:text-left">
+                        <img src="https://scontent-jnb2-1.xx.fbcdn.net/v/t39.30808-6/492045253_3842387025907464_7366459018821485495_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeFKPycyIA_A4GFYCxq0Ra4RDs-3Ls5MbQsOz7cuzkxtC_HtIu4FQ3toRdZx8R4sd1d7PlM2m7hr286UwyjWVT5m&_nc_ohc=vtjK1rof5AcQ7kNvwFPG0PM&_nc_oc=AdkoQUOysIvVexGP5AV09iwm80CbcEBqkIa_3FDRcAZr7_qROZfquqJna4qN6TiQ77Y&_nc_zt=23&_nc_ht=scontent-jnb2-1.xx&_nc_gid=i-34YIwuqt-IjoeQunqpOw&oh=00_AfYGBbWOlYC_XTCL1F7UkHpCpKpt35_KADNr8xWjmhCT6A&oe=68DFE917" alt="Sean Goss, C.E.O & Founder" class="w-48 h-48 rounded-full mx-auto md:mx-0 object-cover shadow-lg mb-4">
+                    </div>
+                    <div class="md:w-2/3">
+                        <h3 class="text-3xl font-bold text-gray-900">SEAN GOSS</h3>
+                        <p class="text-blue-600 font-semibold text-lg mb-2">C.E.O & FOUNDER</p>
+                        <p class="text-gray-600 mb-4">International Financial Reporting Standards (IFRS), Tax Expert, Advisor</p>
+                        <a href="#" class="text-blue-500 hover:text-blue-700">
+                             <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Group Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Our Group of Companies</h2>
+                    <p class="mt-3 text-gray-600 max-w-2xl mx-auto">Proudly affiliated with a diverse group of expert firms.</p>
+                </div>
+                <div class="scroller mx-auto" data-animated="true">
+                    <div class="scroller__inner">
+                        <img src="https://sgafc.co.za/gallery_gen/b1c37c1286e6c92c7b868b54a6912c29_fit.jpg?ts=1741617825" alt="Company Logo 1">
+                        <img src="https://sgafc.co.za/gallery_gen/e956e840f21187bc2f9d7f4577131ce7_fit.jpg?ts=1741617825" alt="Company Logo 2">
+                        <img src="https://sgafc.co.za/gallery_gen/2a4dae55086396d33859357d65529f17_fit.jpg?ts=1741617825" alt="Company Logo 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Testimonials Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Client Testimonials</h2>
+                    <p class="mt-3 text-gray-600 max-w-2xl mx-auto">Hear directly from those we've had the pleasure to serve.</p>
+                </div>
+                <div class="space-y-8">
+                    <div class="testimonial-card p-8 rounded-lg shadow-sm">
+                        <p class="text-lg italic text-gray-700 mb-4">"We are impressed with the professionalism, attention to detail and passion in putting our interests as their clients first. SGA has saved us untold amounts of money and placed us in a position to generate more revenue by making our tax compliant for government contracts, through their understanding and knowledge of tax law. We recommend SGA to anyone who needs to run a successful business, safe in the assurance that their tax obligations and compliance are taken care of."</p>
+                        <div class="text-right">
+                            <p class="font-bold text-gray-900">Sami Modiba Attorneys</p>
+                            <p class="text-gray-500">Specializing in commercial, property, and administrative law.</p>
+                        </div>
+                    </div>
+                     <div class="testimonial-card p-8 rounded-lg shadow-sm">
+                        <p class="text-lg italic text-gray-700 mb-4">"I can't begin to thank you for all your help with my tax issues! I am so excited to have you as my tax consultant ! All the stress I had before you is gone. You are a blessing! I am thankful to have you as part of my team! God bless"</p>
+                        <div class="text-right">
+                            <p class="font-bold text-gray-900">Thuli Madiba</p>
+                        </div>
+                    </div>
+                     <div class="testimonial-card p-8 rounded-lg shadow-sm">
+                        <p class="text-lg italic text-gray-700 mb-4">"I must thank you for changing the life I had with Sars before you! You really saved me from those Sars bullies who even ended taking judgement against LETHU Medical - it almost felt like it was personal. The stress free 180degrees life I lived since you took over - I will ever forget you in my life as long as I live!"</p>
+                        <div class="text-right">
+                            <p class="font-bold text-gray-900">Lethu Medical</p>
+                             <p class="text-gray-500">Clinical Technology At The Heart Of Africa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="./index.html">
+                        <img src="https://i.imgur.com/ytL7NUX.png" alt="SGAFC Accounting Logo" class="h-12">
+                    </a>
+                </div>
+                <div class="text-center md:text-right">
+                    <div class="flex justify-center md:justify-end space-x-6 mb-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+                    </div>
+                    <p class="text-gray-500">&copy; 2025 SGAFC Accounting. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div id="quote-modal" class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center p-4 hidden z-[100]">
+        <div class="bg-white rounded-xl shadow-2xl w-full max-w-2xl h-[90vh] max-h-[700px] transform transition-all duration-300 scale-95 opacity-0" id="modal-content">
+            <div class="relative w-full h-full">
+                <button id="close-modal-button" class="absolute -top-3 -right-3 bg-white rounded-full p-1 shadow-lg text-gray-600 hover:text-gray-900 z-10">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+                <iframe
+                    src="https://form.jotform.com/233113299637561"
+                    class="w-full h-full border-0 rounded-xl"
+                    title="Get a Quote Form"
+                ></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Modal Logic
+        const quoteModal = document.getElementById('quote-modal');
+        const modalContent = document.getElementById('modal-content');
+        const closeModalButton = document.getElementById('close-modal-button');
+        const openModalButtons = document.querySelectorAll('.open-modal-button');
+
+        function openModal() {
+            quoteModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            modalContent.classList.add('scale-95', 'opacity-0');
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            setTimeout(() => {
+                quoteModal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+
+        openModalButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                openModal();
+            });
+        });
+
+        closeModalButton.addEventListener('click', closeModal);
+
+        quoteModal.addEventListener('click', (e) => {
+            if (e.target === quoteModal) {
+                closeModal();
+            }
+        });
+        
+        document.addEventListener('keydown', (e) => {
+            if (e.key === "Escape" && !quoteModal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
+
+        // Slideshow Logic
+        const scrollers = document.querySelectorAll(".scroller");
+
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            addAnimation();
+        }
+
+        function addAnimation() {
+            scrollers.forEach((scroller) => {
+                scroller.setAttribute("data-animated", true);
+
+                const scrollerInner = scroller.querySelector(".scroller__inner");
+                const scrollerContent = Array.from(scrollerInner.children);
+
+                scrollerContent.forEach((item) => {
+                    const duplicatedItem = item.cloneNode(true);
+                    duplicatedItem.setAttribute("aria-hidden", true);
+                    scrollerInner.appendChild(duplicatedItem);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
+
